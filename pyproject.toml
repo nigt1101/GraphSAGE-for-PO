@@ -27,7 +27,7 @@ keywords=["Reinforcement Learning", "Finance"]
 github = "https://github.com/finrl/finrl-library"
 
 [tool.poetry.dependencies]
-python = "^3.7"
+python = ">=3.11,<3.14"
 elegantrl = {git="https://github.com/AI4Finance-Foundation/ElegantRL.git#egg=elegantrl"}
 alpaca-trade-api = "^3"
 ccxt = "^3"
@@ -44,6 +44,17 @@ alpaca-py = "^0.37"
 webdriver-manager = "^4"
 selenium = "^4"
 pandas-market-calendars = "^5"
+fredapi = "^0.5.2"
+torch-geometric = "^2.7.0"
+shimmy = "^2.0.0"
+lightgbm = "^4.6.0"
+networkx = "^3.6.1"
+torch = {version = "2.5.0", source = "pytorch_cpu"}
+tqdm = "^4.67.1"
+gymnasium = "^1.2.3"
+class-resolver = "^0.7.1"
+tensorflow = "^2.20.0"
+optuna = "^4.6.0"
 
 
 [tool.poetry.group.dev.dependencies]
@@ -52,6 +63,12 @@ isort = "^5"
 jupyter = "^1"
 mypy = "^1"
 pandas-stubs = "^2"
+
+
+[[tool.poetry.source]]
+name = "pytorch_cpu"
+url = "https://download.pytorch.org/whl/cpu"
+priority = "explicit"
 
 [build-system]
 requires = ["poetry-core"]
